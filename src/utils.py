@@ -48,6 +48,7 @@ class JobInput:
         self.max_batch_size = job.get("max_batch_size")
         self.apply_chat_template = job.get("apply_chat_template", False)
         self.use_openai_format = job.get("use_openai_format", False)
+        self.chat_template_kwargs = job.get("chat_template_kwargs")
         samp_param = job.get("sampling_params", {})
         if "max_tokens" not in samp_param:
             samp_param["max_tokens"] = 100
